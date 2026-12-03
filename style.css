@@ -55,12 +55,17 @@ nav a:hover {
     border-radius: 8px;
     font-weight: 600;
     text-decoration: none;
-    border: 2px solid var(--noir);
+    /* border: 2px solid var(--noir); */
 }
 
 .btn_blanc  { background-color: var(--blanc);  color: var(--noir); }
 .btn_noir   { background-color: var(--noir);   color: var(--blanc); }
-.btn_orange { background-color: var(--orange); color: var(--blanc); }
+.btn_orange { background-color: var(--orange); color: var(--noir); }
+
+.btn_blanc:hover  { background-color: var(--orange);  color: var(--noir); }
+.btn_noir:hover   { border-bottom: 2px solid var(--noir);   color: var(--noir); background: transparent;}
+.btn_orange:hover { background-color: transparent; color: var(--orange);border-bottom: 2px solid var(--orange) }
+
 
 .hero {
     display: flex;
