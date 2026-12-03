@@ -62,9 +62,9 @@ nav a:hover {
 .btn_noir   { background-color: var(--noir);   color: var(--blanc); }
 .btn_orange { background-color: var(--orange); color: var(--noir); }
 
-.btn_blanc:hover  { background-color: var(--orange);  color: var(--noir); }
+.btn_blanc:hover  { background-color: transparent;  color: var(--blanc); border-bottom: 2px solid var(--blanc); border-left: 1px solid var(--blanc); border-top: 1px solid var(--blanc);}
 .btn_noir:hover   { border-bottom: 2px solid var(--noir);   color: var(--noir); background: transparent;}
-.btn_orange:hover { background-color: transparent; color: var(--orange);border-bottom: 2px solid var(--orange) }
+.btn_orange:hover { background-color: transparent; color: var(--orange);border-bottom: 2px solid var(--orange); }
 
 
 .hero {
