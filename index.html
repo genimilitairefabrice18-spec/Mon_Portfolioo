@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Fabrice - Développeur web junior</title>
+</head>
+<body>
+        <header>
+        <a href="#accueil" class="logo">Fabrice<span>Nexus</span></a>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="btn btn_blanc">Me contacter</a>
+    </header>
+
+        <main>
+            <section id="accueil" class="hero">
+                <div class="hero_texte">
+                    <p>Salut,</p>
+                    <h1>Je suis <span>Fabrice</span><br>développeur web junior</h1>
+                    <p>Passionné par la programmation, je me forme en autodidacte pour devenir le meilleur dans mon domaine.</p>
+                    <p>Mon objectif : devenir développeur Full-Stack, puis me tourner vers la cybersécurité ou l'intelligence artificielle.</p>
+                    <a href="#projets" class="btn btn_noir">Mes projets</a>
+                    <a href="#contact" class="btn btn_orange">Me contacter</a>
+                </div>
+                <img src="images/moi.jpeg" alt="Photo de Fabrice" class="hero_photo">
+            </section>
+<!-- Apropos -->
+            <section id="apropos" class="apropos">
+            <img src="images/me.jpeg" alt="Fabrice" class="apropos_photo">
+            <div class="apropos_texte">
+                <h2>À propos de <span>moi</span></h2>
+                <p>Je suis étudiant en informatique deuxième année BAC PRO et je suis en stage actuellement au sein d'une entreprise de développement Web afin de développer mes compétences </p>
+                <p>J'ai déjà travaillé sur des sites de restaurants, de gestion de ventes et de stocks, comme RestLAB, un site de restaurant avec panier interactif.</p>
+            </div>
+        </section>
+
+        <!-- Compétences -->
+        <section id="competences" class="competences">
+            <h2>Mes <span>compétences</span></h2>
+            <div class="competences_liste">
+                <article class="carte">
+                    <h3>HTML</h3>
+                    <p>Je structure une page web : titres, textes, images, formulaires et liens.</p>
+                </article>
+                <article class="carte">
+                    <h3>CSS</h3>
+                    <p>Je mets en forme mes pages : couleurs, grilles, flexbox et affichage adapté au téléphone.</p>
+                </article>
+                <article class="carte">
+                    <h3>JavaScript</h3>
+                    <p>Je fais réagir une page aux clics de l'utilisateur, comme le panier de RestLAB.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- projets -->
+        <section id="projets" class="projets">
+            <h2>Mes <span>projets</span></h2>
+            <div class="projets_liste">
+
+                <article class="projet">
+                    <img src="images/restlab.png" alt="Capture du site RestLAB">
+                    <div class="projet_infos">
+                        <h3>RestLAB</h3>
+                        <p>Restaurant qui présente ses produits en ligne et qui accueil les gens dans un environnement sain et naturel</p>
+                        <a href="#images/restlab.png" class="btn btn_orange">Voir le projet</a>
+                    </div>
+                </article>
+
+                <article class="projet">
+                    <img src="images/pratinfo.png" alt="Capture du site PratInfor">
+                    <div class="projet_infos">
+                        <h3>PratInfor</h3>
+                        <p>Site de vente de consommables informatiques, de formation et de services informatiques</p>
+                        <a target="_blank" href="https://pratinforburkina-cyber.github.io/PIB/" class="btn btn_orange">Voir le projet</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+<!-- Contact -->
+        <section id="contact">
+            <div class="contact">
+                <h3>Contactez-nous</h3>
+                <form action="" method="get">
+                    <label for="email">Votre e-mail</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@mail.com">
+                    <label for="message">Votre message</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                    <button type="submit">Envoyer</button>
+                </form>
+                <p class="num"><a href="tel:+22677915773">+226 77915773</a></p>
+                <p class="num"><a href="tel:+22666573174">+226 66573174</a></p>
+                <a href="mailto:fabricenexus19@gmail.com">fabricenexus19@gmail.com</a>
+            </div>
+        </section>
+        </main>
+
+        <footer>
+            <p>© 2026 RestLAB</p>
+        </footer>
+</body>
+</html>

@@ -1,0 +1,270 @@
+:root {
+    --orange: #f04a00;
+    --noir: #000000;
+    --blanc: #ffffff;
+    --gris: #efefef;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: var(--gris);
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 80px;
+    background-color: var(--noir);
+}
+
+.logo {
+    color: var(--blanc);
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+nav a {
+    color: var(--blanc);
+    text-decoration: none;
+    margin: 0 14px;
+}
+
+nav a:hover {
+    border-radius: 19px;
+    margin: 0;
+    transition: all ease-in-out 0.2s;
+    transform: translate(3s);
+    padding: 4px 11px;
+    background: var(--blanc);
+    color: var(--noir);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid var(--noir);
+}
+
+.btn_blanc  { background-color: var(--blanc);  color: var(--noir); }
+.btn_noir   { background-color: var(--noir);   color: var(--blanc); }
+.btn_orange { background-color: var(--orange); color: var(--blanc); }
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 80px;
+    min-height: 80vh;
+}
+
+.hero_texte {
+    max-width: 520px;
+}
+
+.hero_texte h1 {
+    font-size: 3rem;
+    margin: 0 0 16px;
+}
+
+.hero_texte h1 span {
+    color: var(--orange);
+}
+
+.hero_texte .btn {
+    margin: 16px 8px 0 0;
+}
+
+.hero_photo {
+    width: 340px;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.apropos {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px;
+    background-color: var(--noir);
+    color: var(--blanc);
+}
+
+.apropos_photo {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 25px var(--orange);
+}
+
+.apropos_texte h2 {
+    font-size: 2.2rem;
+    margin: 0 0 16px;
+}
+
+.apropos_texte h2 span {
+    color: var(--orange);
+}
+
+.apropos_texte p {
+    line-height: 1.7;
+    color: #dddddd;
+}
+/* copetences */
+.competences {
+    padding: 80px;
+    text-align: center;
+}
+
+.competences h2 {
+    font-size: 2.2rem;
+    margin: 0 0 40px;
+}
+
+.competences h2 span {
+    color: var(--orange);
+}
+
+.competences_liste {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.carte {
+    background-color: var(--blanc);
+    padding: 32px 24px;
+    border-radius: 12px;
+    border-bottom: 4px solid var(--orange);
+    transition: transform 0.2s;
+}
+
+.carte:hover {
+    transform: translateY(-6px);
+}
+
+/* Projets */
+.projets {
+    padding: 80px;
+    background-color: var(--noir);
+    color: var(--blanc);
+    text-align: center;
+}
+
+.projets h2 {
+    font-size: 2.2rem;
+    margin: 0 0 40px;
+}
+
+.projets h2 span {
+    color: var(--orange);
+}
+
+.projets_liste {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.projet {
+    background-color: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.projet img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.projet_infos {
+    padding: 20px;
+}
+
+.contact {
+    max-width: 500px;
+    margin: 0 auto 40px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--orange);
+    background-color: var(--blanc);
+    color: var(--noir);
+}
+
+button {
+    background-color: var(--orange);
+    color: var(--noir);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    cursor: pointer;
+    color: var(--gris);
+}
+
+a {
+    color: var(--noir);
+    text-decoration: none;
+}
+
+footer {
+    background: var(--noir);
+    text-align: center;
+    color: var(--blanc);
+    padding: 20px;
+    border-top: 1px solid var(--orange);
+}
+
+@media (max-width: 768px) {
+    .products {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+
+    }
+
+    nav a {
+        text-align: center;
+        margin: 0 10px;
+    }
+}
