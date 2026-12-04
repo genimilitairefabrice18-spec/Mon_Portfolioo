@@ -1,3 +1,11 @@
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
 :root {
     --orange: #f04a00;
     --noir: #000000;
@@ -261,25 +269,96 @@ footer {
     border-top: 1px solid var(--orange);
 }
 
-@media (max-width: 768px) {
-    .products {
-        grid-template-columns: repeat(1, 1fr);
+/* Tablette */
+@media (max-width: 992px) {
+    header {
+        padding: 16px 30px;
     }
 
+    .hero,
+    .apropos,
+    .competences,
+    .projets {
+        padding: 60px 30px;
+    }
+
+    .competences_liste {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Téléphone */
+@media (max-width: 768px) {
     header {
         flex-direction: column;
         gap: 12px;
+        padding: 16px 20px;
     }
 
-    nav{
+    nav {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 10px;
-
     }
 
     nav a {
         text-align: center;
         margin: 0 10px;
+    }
+
+    .hero,
+    .apropos {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 40px 20px;
+        min-height: auto;
+    }
+
+    .hero {
+        flex-direction: column-reverse; /* photo au-dessus du texte */
+    }
+
+    .hero_texte h1 {
+        font-size: 2rem;
+    }
+
+    .hero_photo,
+    .apropos_photo {
+        width: 240px;
+        height: 300px;
+    }
+
+    .competences,
+    .projets {
+        padding: 40px 20px;
+    }
+
+    .competences_liste,
+    .projets_liste {
+        grid-template-columns: 1fr;
+    }
+
+    .contact {
+        padding: 0 20px;
+    }
+}
+
+/* Petit téléphone */
+@media (max-width: 480px) {
+    .hero_texte h1 {
+        font-size: 1.7rem;
+    }
+
+    .hero_photo,
+    .apropos_photo {
+        width: 200px;
+        height: 260px;
+    }
+
+    .hero_texte .btn {
+        display: block;
+        margin: 12px 0 0;
+        text-align: center;
     }
 }
