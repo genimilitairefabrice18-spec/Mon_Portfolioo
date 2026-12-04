@@ -256,6 +256,10 @@ button:hover{
     color: var(--gris);
 }
 
+.menu_btn{
+    display: none;
+}
+
 a {
     color: var(--noir);
     text-decoration: none;
@@ -289,22 +293,44 @@ footer {
 
 /* Téléphone */
 @media (max-width: 768px) {
-    header {
-        flex-direction: column;
-        gap: 12px;
-        padding: 16px 20px;
-    }
+header {
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 16px 20px;
+}
 
-    nav {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
-    }
+.menu_btn {
+    display: block;
+    background: transparent;
+    color: var(--blanc);
+    font-size: 1.8rem;
+    border: none;
+    padding: 0 8px;
+    cursor: pointer;
+}
 
-    nav a {
-        text-align: center;
-        margin: 0 10px;
-    }
+nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+nav.ouvert {
+    display: flex;
+}
+
+nav a {
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+}
+
+header .btn_blanc {
+    display: none;
+}
 
     .hero,
     .apropos {

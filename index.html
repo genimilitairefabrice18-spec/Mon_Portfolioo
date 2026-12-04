@@ -11,6 +11,7 @@
 <body>
         <header>
         <a href="#accueil" class="logo">Fabrice<span>Nexus</span></a>
+        <button class="menu_btn" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
         <nav>
             <a href="#accueil">Accueil</a>
             <a href="#apropos">À propos</a>
@@ -105,7 +106,24 @@
         </main>
 
         <footer>
-            <p>© 2026 RestLAB</p>
+            <p>© 2026 Fabrice Nexus</p>
         </footer>
+        <script>
+            const bouton = document.getElementById("menuBtn");
+            const menu = document.querySelector("nav");
+
+            // Clic sur le bouton : on ajoute ou on enlève la classe "ouvert"
+            bouton.addEventListener("click", function () {
+                menu.classList.toggle("ouvert");
+            });
+
+            // Clic sur un lien : on referme le menu
+            const liens = document.querySelectorAll("nav a");
+            for (let i = 0; i < liens.length; i++) {
+                liens[i].addEventListener("click", function () {
+                    menu.classList.remove("ouvert");
+                });
+            }
+        </script>
 </body>
 </html>
